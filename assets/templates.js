@@ -2419,4 +2419,15 @@ window.EveryDayToDoTemplates = [
       { title: "Choose one topic to revisit and schedule a short practice session", priority: "medium" },
     ],
   },
+  {
+    id: "research-question-refinement",
+    title: "Research question refinement",
+    category: "Research",
+    description: "Turn a broad research interest into a question an experiment can answer.",
+    tasks: [
+      { title: "Write the question and identify the uncertain claim", priority: "high" },
+      { title: "Define the evidence that would support or challenge the claim", priority: "high" },
+      { title: "Choose a small experiment and record its expected limitations", priority: "medium" },
+    ],
+  },
 ];
