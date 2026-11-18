@@ -2430,4 +2430,15 @@ window.EveryDayToDoTemplates = [
       { title: "Choose a small experiment and record its expected limitations", priority: "medium" },
     ],
   },
+  {
+    id: "release-note-draft",
+    title: "Release note draft",
+    category: "Engineering",
+    description: "Describe a release in terms of changes that matter to its users.",
+    tasks: [
+      { title: "Review merged changes and group them by user-visible impact", priority: "high" },
+      { title: "Describe new behavior, fixes, and required migration steps", priority: "high" },
+      { title: "Verify examples and links against the release version", priority: "medium" },
+    ],
+  },
 ];
