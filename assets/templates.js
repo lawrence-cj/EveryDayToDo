@@ -2441,4 +2441,15 @@ window.EveryDayToDoTemplates = [
       { title: "Verify examples and links against the release version", priority: "medium" },
     ],
   },
+  {
+    id: "reading-backlog-triage",
+    title: "Reading backlog triage",
+    category: "Learning",
+    description: "Reduce a reading backlog to a short list connected to current goals.",
+    tasks: [
+      { title: "Review saved material and discard items that are no longer relevant", priority: "medium" },
+      { title: "Choose one item that answers a current question", priority: "high" },
+      { title: "Reserve reading time and write down what to look for", priority: "medium" },
+    ],
+  },
 ];
