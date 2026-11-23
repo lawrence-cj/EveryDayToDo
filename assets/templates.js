@@ -2452,4 +2452,15 @@ window.EveryDayToDoTemplates = [
       { title: "Reserve reading time and write down what to look for", priority: "medium" },
     ],
   },
+  {
+    id: "debugging-session-plan",
+    title: "Debugging session plan",
+    category: "Engineering",
+    description: "Narrow a bug investigation to a reproducible failure and a testable explanation.",
+    tasks: [
+      { title: "Capture the failing input, expected result, and observed behavior", priority: "high" },
+      { title: "Reduce the failure to the smallest reproducible example", priority: "high" },
+      { title: "Test one explanation at a time and record the evidence", priority: "medium" },
+    ],
+  },
 ];
