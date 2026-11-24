@@ -2463,4 +2463,15 @@ window.EveryDayToDoTemplates = [
       { title: "Test one explanation at a time and record the evidence", priority: "medium" },
     ],
   },
+  {
+    id: "paper-figure-review",
+    title: "Paper figure review",
+    category: "Research",
+    description: "Check whether a research figure communicates its evidence clearly.",
+    tasks: [
+      { title: "Match the figure to the claim it is intended to support", priority: "high" },
+      { title: "Verify axes, units, legends, and comparison conditions", priority: "high" },
+      { title: "Revise the caption to explain the result and its limitations", priority: "medium" },
+    ],
+  },
 ];
