@@ -2474,4 +2474,15 @@ window.EveryDayToDoTemplates = [
       { title: "Revise the caption to explain the result and its limitations", priority: "medium" },
     ],
   },
+  {
+    id: "knowledge-transfer-note",
+    title: "Knowledge transfer note",
+    category: "Work",
+    description: "Leave a concise explanation that helps another person continue the work.",
+    tasks: [
+      { title: "Describe the current state and the decisions already made", priority: "high" },
+      { title: "Link the essential files and explain how to run the key steps", priority: "high" },
+      { title: "List unresolved questions and the next recommended action", priority: "medium" },
+    ],
+  },
 ];
