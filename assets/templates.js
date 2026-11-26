@@ -2485,4 +2485,15 @@ window.EveryDayToDoTemplates = [
       { title: "List unresolved questions and the next recommended action", priority: "medium" },
     ],
   },
+  {
+    id: "month-end-task-rollover",
+    title: "Month-end task rollover",
+    category: "Organization",
+    description: "Review unfinished tasks before carrying them into the next month.",
+    tasks: [
+      { title: "Review open tasks and remove those that no longer matter", priority: "medium" },
+      { title: "Choose which unfinished commitments still deserve time", priority: "high" },
+      { title: "Set realistic dates and a first action for each retained task", priority: "high" },
+    ],
+  },
 ];
